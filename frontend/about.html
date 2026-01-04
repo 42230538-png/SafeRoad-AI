@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About – SafeRoad AI</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Font Awesome (optional icons) -->
+    <link 
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    >
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container">
+            <span class="logo">🚦 SafeRoad AI</span>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="demo.html">Demo</a>
+                <a href="about.html" class="active">About</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="container">
+
+        <!-- About Section -->
+        <div class="card">
+            <h1>About SafeRoad AI</h1>
+            <p>
+                SafeRoad AI is an intelligent web-based system designed to automatically
+                detect car accidents from road-scene video data using Artificial Intelligence.
+            </p>
+
+            <p>
+                Road accidents are among the leading causes of injuries and fatalities worldwide.
+                Although many cities deploy CCTV cameras and dashcams to monitor roads,
+                manually observing these video streams is inefficient, time-consuming,
+                and prone to human error. Delayed accident detection can significantly
+                increase emergency response time.
+            </p>
+
+            <p>
+                SafeRoad AI addresses this challenge by providing an automated solution
+                that analyzes road videos and identifies accident events without the
+                need for continuous human monitoring.
+            </p>
+        </div>
+
+        <!-- How It Works -->
+        <div class="card">
+            <h2><i class="fa-solid fa-gears"></i> How SafeRoad AI Works</h2>
+
+            <ol class="steps">
+                <li>User uploads a road-scene video captured from CCTV cameras or dashcams.</li>
+                <li>The backend server processes the video using computer vision techniques.</li>
+                <li>YOLO extracts spatial features related to objects and motion.</li>
+                <li>Temporal patterns are analyzed using a CNN + BiLSTM + Attention model.</li>
+                <li>The system classifies the video as <b>Accident</b> or <b>Normal Traffic</b>.</li>
+                <li>The output video is visually annotated using green and red overlays.</li>
+            </ol>
+        </div>
+
+        <!-- Real World Importance -->
+        <div class="card">
+            <h2><i class="fa-solid fa-road"></i> Real-World Importance</h2>
+
+            <p>
+                SafeRoad AI demonstrates how Artificial Intelligence can be integrated
+                into intelligent transportation systems to improve road safety.
+            </p>
+
+            <ul>
+                <li>Faster accident detection</li>
+                <li>Reduced dependency on manual monitoring</li>
+                <li>Support for emergency response systems</li>
+                <li>Foundation for smart city traffic solutions</li>
+            </ul>
+        </div>
+
+        <!-- Project Scope -->
+        <div class="card">
+            <h2><i class="fa-solid fa-diagram-project"></i> Project Scope</h2>
+
+            <p>
+                This project is implemented as a prototype system to demonstrate the
+                feasibility of AI-based accident detection from video data.
+                Future extensions may include real-time CCTV stream processing,
+                larger datasets, and advanced alert mechanisms.
+            </p>
+        </div>
+
+    </div>
+
+</body>
+</html>

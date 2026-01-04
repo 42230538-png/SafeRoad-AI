@@ -1,0 +1,227 @@
+/* =========================
+   GLOBAL RESET
+========================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* =========================
+   BODY
+========================= */
+body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    background-color: #f4f7fb;
+    color: #222;
+    line-height: 1.6;
+}
+
+/* =========================
+   CONTAINER
+========================= */
+.container {
+    width: 100%;
+    max-width: 1100px;
+    margin: auto;
+    padding: 16px;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+.navbar {
+    background-color: #0d1b2a;
+    padding: 12px 0;
+}
+
+.navbar .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo {
+    color: #ffffff;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.nav-links {
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    text-decoration: underline;
+}
+
+/* Mobile Navbar */
+@media (max-width: 768px) {
+    .nav-links {
+        width: 100%;
+        justify-content: center;
+        margin-top: 10px;
+    }
+}
+
+/* =========================
+   CARDS
+========================= */
+.card {
+    background: #ffffff;
+    padding: 22px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+    margin-bottom: 24px;
+}
+
+/* =========================
+   HEADINGS
+========================= */
+h1, h2, h3 {
+    margin-bottom: 12px;
+    color: #0d1b2a;
+}
+
+/* =========================
+   BUTTONS
+========================= */
+button {
+    background-color: #1b4ed8;
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    padding: 12px 20px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #153fa8;
+}
+
+button:disabled {
+    background-color: #999;
+    cursor: not-allowed;
+}
+
+/* Full-width buttons on mobile */
+@media (max-width: 600px) {
+    button {
+        width: 100%;
+    }
+}
+
+/* =========================
+   INPUTS
+========================= */
+input[type="file"] {
+    padding: 10px;
+    font-size: 15px;
+}
+
+/* =========================
+   STATUS TEXT
+========================= */
+.status {
+    margin-top: 10px;
+    font-weight: 500;
+}
+
+/* =========================
+   SPINNER
+========================= */
+.spinner {
+    width: 40px;
+    height: 40px;
+    border: 5px solid #ccc;
+    border-top: 5px solid #1b4ed8;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+    margin: 20px auto;
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* =========================
+   VIDEO
+========================= */
+video {
+    width: 100%;
+    max-height: 450px;
+    border-radius: 10px;
+    margin-top: 15px;
+}
+
+/* =========================
+   ALERT BOX
+========================= */
+.alert-box {
+    padding: 16px;
+    border-radius: 10px;
+    margin-top: 10px;
+    font-size: 16px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.alert-accident {
+    background-color: #ffe5e5;
+    color: #b30000;
+    border-left: 6px solid #b30000;
+}
+
+.alert-normal {
+    background-color: #e5ffe5;
+    color: #006600;
+    border-left: 6px solid #006600;
+}
+
+/* Responsive alert text */
+@media (max-width: 600px) {
+    .alert-box {
+        font-size: 15px;
+    }
+}
+
+/* =========================
+   FEATURES (HOME PAGE)
+========================= */
+.features {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.feature-box {
+    background: #f0f4ff;
+    padding: 16px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+@media (max-width: 900px) {
+    .features {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .features {
+        grid-template-columns: 1fr;
+    }
+}

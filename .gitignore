@@ -1,0 +1,41 @@
+# ===============================
+# Python
+# ===============================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+venv/
+backend/ .env
+.env/
+
+# ===============================
+# Model & AI files
+# ===============================
+models/*.h5
+models/*.onnx
+models/*.npz
+
+# ===============================
+# Videos (IMPORTANT)
+# ===============================
+*.mp4
+*.mov
+*.avi
+*.webm
+
+VideosTest/
+VideosForest/
+outputs/
+uploads/
+Videos/
+VideosToTest/
+
+
+# ===============================
+# OS / Editor
+# ===============================
+.DS_Store
+.vscode/
+.idea/
